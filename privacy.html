@@ -8,10 +8,10 @@
 <p>Responsible for the data: Plain Goose, the developer named on the app’s App Store page, <a href="mailto:support@plaingoose.com">support@plaingoose.com</a>.</p>
 
 <h2>Without AI redraw</h2>
-<p>The app sends us nothing about you or your pictures. When you open a photo or the Pro screen, it asks our server whether AI redraws are available right now; the question carries no picture, no name and no number of yours. The app has no accounts, no analytics, no advertising and no tracking. Photos you pick or take are traced on your device, and the stencils are stored in the app. If you back up your iPhone, for example to iCloud, the backup can include them. Deleting a stencil removes it from the app, and deleting the app removes them all. Only the count of your free designs (random numbers, no pictures) stays in the iPhone’s keychain, so that installing the app again does not start it over. If you print, share or save a stencil, it goes where you send it (your printer, another app, or your photo library).</p>
+<p>The app sends us nothing about you or your pictures. When you open a photo or the Pro screen, it asks our server whether AI redraws are available right now; the question carries no picture, no name and no number of yours. The app has no accounts, no analytics, no advertising and no tracking. Photos you pick or take are traced on your device, and the stencils are stored in the app. If you back up your iPhone, for example to iCloud, the backup can include them. Deleting a stencil removes it from the app, and deleting the app removes them all. When you share a stencil or send it to a printer app, the app first writes a temporary copy of the file on your iPhone. If you cancel, that copy is deleted at once. Otherwise it stays, also after you delete the stencil, until the app next starts or exports something and the copy is more than an hour old. Only a list of your free designs stays in the iPhone’s keychain, so that installing the app again does not start it over. It holds a fingerprint of each design: a number worked out from the picture. The same picture gives the same number, but the picture cannot be made from it. This list is not sent to us. If you print, share or save a stencil, it goes where you send it (your printer, another app, or your photo library).</p>
 <p>Two things reach our server without the app sending them, because Apple tells us about purchases:</p>
 <ul>
-<li>When Pro is bought or renewed, we store a hashed form of Apple’s number for your app download and until when Pro lasts. That keeps the money for your AI redraws aside, whether you use them or not.</li>
+<li>When Pro is bought or renewed, we store Apple’s number of that purchase, which plan it is, until when it lasts and a hashed form of Apple’s number for your app download. That keeps the money for your AI redraws aside, whether you use them or not.</li>
 <li>When a purchase is refunded or taken back, we store its transaction number, so it can no longer be used for AI redraw.</li>
 </ul>
 
@@ -32,9 +32,9 @@
 <h3>What we store</h3>
 <ul>
 <li>a key for your installation of the app (its ID, public part and a use counter), with a hashed form of Apple’s number for your app download</li>
-<li>for each attempt: a random attempt number, that hashed number, whether it counted against the free tries, the free week, a month of Pro or Lifetime, its time, its cost to us and whether it was given back</li>
+<li>for each attempt: a random attempt number, that hashed number, whether it counted against the free tries, the free week, a month of Pro or Lifetime, its time, its cost to us, and whether it brought a picture, brought none or was given back</li>
 <li>if the app gives an attempt back before its picture has arrived: the attempt number with the hashed number</li>
-<li>if you have Pro: the hashed number and until when your Pro lasts</li>
+<li>if you have Pro: for each purchase Apple’s number of it, the plan and until when it lasts, with the hashed number; and until when your place for AI redraws lasts</li>
 <li>the transaction numbers of refunded purchases, with the time of the refund message</li>
 </ul>
 <p>We do not store your pictures, your name or your e-mail address in these records. We keep them to apply the limits and our spending cap.</p>
@@ -43,7 +43,7 @@
 <li><b>Attempts in a month of Pro:</b> 396 days (about 13 months) after the attempt the hashed number is removed. A random number, the time and the cost stay, because our spending cap adds them up.</li>
 <li><b>Attempts from the free tries, the free week or Lifetime:</b> with the hashed number for as long as we offer AI redraw, because these are given once per person.</li>
 <li><b>The key of your installation:</b> 396 days. If you still use AI redraw then, the app makes a new one.</li>
-<li><b>Until when your Pro lasts:</b> until three days after a subscription ends; with Lifetime, for as long as we offer AI redraw.</li>
+<li><b>Your purchases of Pro and until when they last:</b> until three days after a subscription period ends; with Lifetime, for as long as we offer AI redraw. A refunded Lifetime purchase: at most 13 months after the refund.</li>
 <li><b>An attempt given back early:</b> one day.</li>
 <li><b>Transaction numbers of refunded purchases:</b> for as long as we offer AI redraw.</li>
 </ul>
@@ -53,7 +53,7 @@
 <h3>The invisible mark</h3>
 <p>Every picture drawn by Google’s AI carries <a href="https://deepmind.google/technologies/synthid/">SynthID</a>, an invisible mark that says it was made with AI. We neither remove nor hide it.</p>
 <h3>Why, and on what basis</h3>
-<p>The picture and the records are used only to redraw your picture, to count your tries and to prevent misuse. The basis for AI redraws is your consent. The basis for keeping your Pro’s end date is the purchase itself, and for the numbers of refunded purchases our interest in not giving out what was paid back.</p>
+<p>The picture and the records are used only to redraw your picture, to count your tries and to prevent misuse. The basis for AI redraws is your consent. The basis for keeping your purchases of Pro and their end dates is the purchase itself, and for the numbers of refunded purchases our interest in not giving out what was paid back.</p>
 <h3>Outside the European Union</h3>
 <p>Google and Cloudflare are companies based in the United States, and your data is processed outside the EU: our records are stored in eastern North America, and our server can run anywhere in the world. Google may store it temporarily in any country where it or its agents have facilities. For data that leaves the EEA, the UK or Switzerland, <a href="https://business.safety.google/processorterms/">Google’s</a> and <a href="https://www.cloudflare.com/cloudflare-customer-dpa/">Cloudflare’s</a> data processing terms rely on the Data Privacy Framework for certified companies in the United States and, where that or another approved safeguard does not apply, on Standard Contractual Clauses.</p>
 <h3>Changing your mind</h3>
@@ -61,7 +61,7 @@
 <h3>Deletion and your rights</h3>
 <p>Our records do not know your name, so we find them by a code. If you bought Pro or have ever allowed AI redraw, the app’s Settings show your <b>support code</b>. Your iPhone works it out itself and sends nothing to us for it; it is the hashed number from the list above. Copy it and send it to <a href="mailto:support@plaingoose.com">support@plaingoose.com</a>, and write whether you want to know what we store under it or have it deleted. We use your message only to answer you.</p>
 <p>If you deleted the app, install it again and restore Pro or allow AI redraw: the code is the same for the same Apple Account. If you have Pro only through Family Sharing, the entry belongs to the person who bought it.</p>
-<p>Before you ask for deletion, choose “Stop allowing it” in Settings. We then remove the hashed number from your attempts, so that only a random number, the time and the cost stay, and delete the keys of your installations. If you used redraws of the free week, Pro or Lifetime in the current month, we do it when the month is over. While you have Pro, the hashed number and its end date stay until Pro ends, or we delete them too if you write that you will not use AI redraws any more. The transaction number of a refunded purchase is not connected to the code.</p>
+<p>Before you ask for deletion, choose “Stop allowing it” in Settings. We then remove the hashed number from your attempts, so that only a random number, the time and the cost stay, and delete the keys of your installations. If you used redraws of the free week, Pro or Lifetime in the current month, we do it when the month is over. While you have Pro, the hashed number, the purchase and its end date stay until Pro ends, or we delete them too if you write that you will not use AI redraws any more. The list of refunded purchases holds only their transaction numbers and times, not the code.</p>
 <p>You can also complain to your data protection authority.</p>
 
 <h2>Adults and pictures of people</h2>
